@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<rect width="720" height="360" fill="#fbfaf7"/>
+<text x="56" y="24" font-size="15" font-weight="600" fill="#1d1b16">hanoi: solve rate by difficulty</text>
+<line x1="56" x2="500" y1="312" y2="312" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="316" font-size="11" text-anchor="end" fill="#6b6658">0%</text>
+<line x1="56" x2="500" y1="245" y2="245" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="249" font-size="11" text-anchor="end" fill="#6b6658">25%</text>
+<line x1="56" x2="500" y1="178" y2="178" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="182" font-size="11" text-anchor="end" fill="#6b6658">50%</text>
+<line x1="56" x2="500" y1="111" y2="111" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="115" font-size="11" text-anchor="end" fill="#6b6658">75%</text>
+<line x1="56" x2="500" y1="44" y2="44" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="48" font-size="11" text-anchor="end" fill="#6b6658">100%</text>
+<text x="56" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L1</text>
+<text x="204" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L2</text>
+<text x="352" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L3</text>
+<text x="500" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L4</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44 204,82.2857142857143 352,312 500,312"/>
+<line x1="56" x2="56" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>Nemotron Bolt E4B + Relate one-step frontier L1: 7/7</title></circle>
+<line x1="204" x2="204" y1="181.5200468895" y2="50.881960194325245" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="82.2857142857143" r="3.5" fill="#444"><title>Nemotron Bolt E4B + Relate one-step frontier L2: 6/7</title></circle>
+<line x1="352" x2="352" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="312" r="3.5" fill="#444"><title>Nemotron Bolt E4B + Relate one-step frontier L3: 0/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>Nemotron Bolt E4B + Relate one-step frontier L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="48" y2="48" stroke="#444" stroke-width="2.25" />
+<text x="546" y="52" font-size="11" fill="#1d1b16">Nemotron Bolt E4B + Relate one-step frontier</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44 204,197.14285714285717 352,312 500,312"/>
+<line x1="56" x2="56" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking on) L1: 7/7</title></circle>
+<line x1="204" x2="204" y1="269.59786483361603" y2="111.12173374961893" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="197.14285714285717" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking on) L2: 3/7</title></circle>
+<line x1="352" x2="352" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="312" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking on) L3: 0/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking on) L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="68" y2="68" stroke="#444" stroke-width="2.25" />
+<text x="546" y="72" font-size="11" fill="#1d1b16">Nemotron Bolt E4B, alone (thinking on)</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,273.7142857142857 204,312 352,312 500,312"/>
+<line x1="56" x2="56" y1="305.11803980567475" y2="174.47995311049996" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="273.7142857142857" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking off) L1: 1/7</title></circle>
+<line x1="204" x2="204" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="312" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking off) L2: 0/7</title></circle>
+<line x1="352" x2="352" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="312" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking off) L3: 0/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>Nemotron Bolt E4B, alone (thinking off) L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="88" y2="88" stroke="#444" stroke-width="2.25" />
+<text x="546" y="92" font-size="11" fill="#1d1b16">Nemotron Bolt E4B, alone (thinking off)</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44 204,82.2857142857143 352,312 500,312"/>
+<line x1="56" x2="56" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B + Relate one-step frontier L1: 7/7</title></circle>
+<line x1="204" x2="204" y1="181.5200468895" y2="50.881960194325245" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="82.2857142857143" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B + Relate one-step frontier L2: 6/7</title></circle>
+<line x1="352" x2="352" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="312" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B + Relate one-step frontier L3: 0/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B + Relate one-step frontier L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="108" y2="108" stroke="#444" stroke-width="2.25" />
+<text x="546" y="112" font-size="11" fill="#1d1b16">Nemotron Lightning 30B-A3B + Relate one-step frontier</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44 204,158.85714285714286 352,312 500,312"/>
+<line x1="56" x2="56" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B, alone (thinking on) L1: 7/7</title></circle>
+<line x1="204" x2="204" y1="244.8782662503811" y2="86.402135166384" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="158.85714285714286" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B, alone (thinking on) L2: 4/7</title></circle>
+<line x1="352" x2="352" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="312" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B, alone (thinking on) L3: 0/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>Nemotron Lightning 30B-A3B, alone (thinking on) L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="128" y2="128" stroke="#444" stroke-width="2.25" />
+<text x="546" y="132" font-size="11" fill="#1d1b16">Nemotron Lightning 30B-A3B, alone (thinking on)</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44 204,235.42857142857144 352,312 500,312"/>
+<line x1="56" x2="56" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>No model: every legal move, best by heuristic L1: 7/7</title></circle>
+<line x1="204" x2="204" y1="289.9657995899839" y2="140.19299615972102" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="235.42857142857144" r="3.5" fill="#444"><title>No model: every legal move, best by heuristic L2: 2/7</title></circle>
+<line x1="352" x2="352" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="312" r="3.5" fill="#444"><title>No model: every legal move, best by heuristic L3: 0/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>No model: every legal move, best by heuristic L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="148" y2="148" stroke="#444" stroke-width="2.25" />
+<text x="546" y="152" font-size="11" fill="#1d1b16">No model: every legal move, best by heuristic</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44 204,44 352,197.14285714285717 500,312"/>
+<line x1="56" x2="56" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>No model: every legal move, best by goal facts only L1: 7/7</title></circle>
+<line x1="204" x2="204" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="44" r="3.5" fill="#444"><title>No model: every legal move, best by goal facts only L2: 7/7</title></circle>
+<line x1="352" x2="352" y1="269.59786483361603" y2="111.12173374961893" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="197.14285714285717" r="3.5" fill="#444"><title>No model: every legal move, best by goal facts only L3: 3/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>No model: every legal move, best by goal facts only L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="168" y2="168" stroke="#444" stroke-width="2.25" />
+<text x="546" y="172" font-size="11" fill="#1d1b16">No model: every legal move, best by goal facts only</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44 204,158.85714285714286 352,312 500,312"/>
+<line x1="56" x2="56" y1="138.96280991735537" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>No model: 4 random legal moves per step L1: 7/7</title></circle>
+<line x1="204" x2="204" y1="244.8782662503811" y2="86.402135166384" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="204" cy="158.85714285714286" r="3.5" fill="#444"><title>No model: 4 random legal moves per step L2: 4/7</title></circle>
+<line x1="352" x2="352" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="352" cy="312" r="3.5" fill="#444"><title>No model: 4 random legal moves per step L3: 0/7</title></circle>
+<line x1="500" x2="500" y1="312" y2="217.03719008264466" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#444"><title>No model: 4 random legal moves per step L4: 0/7</title></circle>
+<line x1="516" x2="540" y1="188" y2="188" stroke="#444" stroke-width="2.25" />
+<text x="546" y="192" font-size="11" fill="#1d1b16">No model: 4 random legal moves per step</text>
+<text x="56" y="350" font-size="10" fill="#8a8472">Bars: 95% Wilson interval. n per point shown on hover.</text>
+</svg>

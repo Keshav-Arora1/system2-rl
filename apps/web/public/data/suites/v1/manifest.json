@@ -1,0 +1,56 @@
+{
+  "name": "v1",
+  "createdAt": "2026-11-29T17:38:36.136Z",
+  "generator": "s2rl bench freeze (seeds = deriveSeed(suite, domain, level, index))",
+  "files": [
+    {
+      "file": "blocks.jsonl",
+      "domain": "blocks",
+      "levels": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "problems": 25,
+      "sha256": "740eaf819d7b805be2d57f0015b517082e461414254a50da4fdb07d320729839"
+    },
+    {
+      "file": "desk.jsonl",
+      "domain": "desk",
+      "levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "problems": 16,
+      "sha256": "3733e92087cdf3a87cbfdfbca7fa41c08b1c34dfe18187b6b8215c049310196b"
+    },
+    {
+      "file": "hanoi.jsonl",
+      "domain": "hanoi",
+      "levels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "problems": 12,
+      "sha256": "21471950a4bc7c005b0d230c2992e5b32f1157cc7a7d943222627507a7cfc1a9"
+    },
+    {
+      "file": "migrate.jsonl",
+      "domain": "migrate",
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "problems": 16,
+      "sha256": "64b1d4cb005a2747cd4738981acf349fbc5fa721a9865b7fe84a82275b32202b"
+    }
+  ]
+}

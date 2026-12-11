@@ -1,0 +1,19 @@
+{
+  "name": "@s2rl/bench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frozen benchmark suites, setups (model alone, model + Relate lookahead, no-model controls), a resumable runner, and reports with confidence intervals.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@s2rl/domains": "workspace:*",
+    "@s2rl/engine": "workspace:*",
+    "@s2rl/llm": "workspace:*",
+    "@s2rl/relate": "workspace:*"
+  }
+}

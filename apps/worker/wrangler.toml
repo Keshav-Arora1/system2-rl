@@ -1,0 +1,20 @@
+# Cloudflare Worker for SYSTEM2-RL. Free plan: 100,000 requests/day and
+# 10 ms CPU per request. The proxy only forwards calls (waiting on the
+# network is not CPU time); the search runs in the visitor's browser.
+#
+# Deploy:
+#   pnpm web:build
+#   cd apps/worker && npx wrangler secret put GROQ_API_KEY   # optional: without it visitors bring their own key
+#   npx wrangler deploy
+name = "system2-rl"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "../web/dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+# Limits on the shared key default to 600 calls a day and 20 per visitor per
+# minute (packages/llm/src/proxy.ts). Override with DAILY_SERVER_CALLS and
+# PER_CLIENT_PER_MINUTE as [vars] if your token can read Worker secrets.

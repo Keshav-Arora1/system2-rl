@@ -1,0 +1,9 @@
+{
+  "suite": "v2",
+  "setups": [
+    "slm-frontier-goal"
+  ],
+  "backend": "native",
+  "mode": "record",
+  "startedAt": "2026-11-30T17:20:12.983Z"
+}

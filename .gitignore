@@ -1,0 +1,37 @@
+# secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# scratch / research material (never committed)
+.scratch/
+
+# kiro machine-local settings
+.kiro/settings/
+
+# deps & build output
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.vite/
+.wrangler/
+playwright-report/
+test-results/
+
+# runtime state (scratch cassettes, logs, native library, browsers)
+.s2rl/
+
+# full search traces are large and can be regenerated from the cassettes
+# (pnpm s2rl bench run ... --replay); compact copies are in apps/web/public/data
+bench/runs/*/traces/
+
+# media: keep the final video and stills, not raw recordings
+media/raw/
+media/demo.webm
+
+# os / editor
+.DS_Store
+*.log

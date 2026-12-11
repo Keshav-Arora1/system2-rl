@@ -1,0 +1,22 @@
+{
+  "name": "@s2rl/cli",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The s2rl command: solve problems, run and report benchmarks, measure forks, inspect the skill graph.",
+  "type": "module",
+  "bin": {
+    "s2rl": "./src/main.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@s2rl/bench": "workspace:*",
+    "@s2rl/domains": "workspace:*",
+    "@s2rl/engine": "workspace:*",
+    "@s2rl/llm": "workspace:*",
+    "@s2rl/relate": "workspace:*",
+    "commander": "15.1.0",
+    "picocolors": "1.1.1"
+  }
+}

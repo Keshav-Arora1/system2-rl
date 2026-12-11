@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 218" width="720" height="218" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<rect width="720" height="218" fill="#fbfaf7"/>
+<text x="16" y="24" font-size="15" font-weight="600" fill="#1d1b16">blocks: dollars per solved problem (list price)</text>
+<text x="290" y="62" font-size="12" text-anchor="end" fill="#1d1b16">gpt-oss-20b + Relate lookahead</text>
+<rect x="300" y="50" width="66.15164090173147" height="16" fill="#0b6e4f"/>
+<text x="372.15164090173147" y="62" font-size="11" fill="#1d1b16">$0.0023</text>
+<text x="290" y="92" font-size="12" text-anchor="end" fill="#1d1b16">gpt-oss-120b + Relate lookahead</text>
+<rect x="300" y="80" width="42.298756000820134" height="16" fill="#444"/>
+<text x="348.29875600082016" y="92" font-size="11" fill="#1d1b16">$0.0015</text>
+<text x="290" y="122" font-size="12" text-anchor="end" fill="#1d1b16">Qwen3.8-27B thinking (high), alone</text>
+<rect x="300" y="110" width="326.84603256527544" height="16" fill="#a63d40"/>
+<text x="632.8460325652754" y="122" font-size="11" fill="#1d1b16">$0.011</text>
+<text x="290" y="152" font-size="12" text-anchor="end" fill="#1d1b16">Qwen3.8-27B thinking (default effort), alone</text>
+<rect x="300" y="140" width="330" height="16" fill="#444"/>
+<text x="636" y="152" font-size="11" fill="#1d1b16">$0.011</text>
+<text x="290" y="182" font-size="12" text-anchor="end" fill="#1d1b16">gpt-oss-120b, alone</text>
+<rect x="300" y="170" width="75.22870283302342" height="16" fill="#444"/>
+<text x="381.2287028330234" y="182" font-size="11" fill="#1d1b16">$0.0026</text>
+</svg>

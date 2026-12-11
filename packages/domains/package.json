@@ -1,0 +1,20 @@
+{
+  "name": "@s2rl/domains",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Benchmark worlds for SYSTEM2-RL. Every rule is a Cypher query; every generator is seeded.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@s2rl/engine": "workspace:*"
+  },
+  "devDependencies": {
+    "@s2rl/relate": "workspace:*",
+    "fast-check": "4.11.0"
+  }
+}

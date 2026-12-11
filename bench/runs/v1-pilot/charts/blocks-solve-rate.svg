@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<rect width="720" height="360" fill="#fbfaf7"/>
+<text x="56" y="24" font-size="15" font-weight="600" fill="#1d1b16">blocks: solve rate by difficulty</text>
+<line x1="56" x2="500" y1="312" y2="312" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="316" font-size="11" text-anchor="end" fill="#6b6658">0%</text>
+<line x1="56" x2="500" y1="245" y2="245" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="249" font-size="11" text-anchor="end" fill="#6b6658">25%</text>
+<line x1="56" x2="500" y1="178" y2="178" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="182" font-size="11" text-anchor="end" fill="#6b6658">50%</text>
+<line x1="56" x2="500" y1="111" y2="111" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="115" font-size="11" text-anchor="end" fill="#6b6658">75%</text>
+<line x1="56" x2="500" y1="44" y2="44" stroke="#e4e1d8" stroke-width="1"/>
+<text x="48" y="48" font-size="11" text-anchor="end" fill="#6b6658">100%</text>
+<text x="56" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L2</text>
+<text x="167" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L3</text>
+<text x="278" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L4</text>
+<text x="389" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L5</text>
+<text x="500" y="332" font-size="11" text-anchor="middle" fill="#6b6658">L6</text>
+<polyline fill="none" stroke="#0b6e4f" stroke-width="2.25"  points="56,44 167,44"/>
+<line x1="56" x2="56" y1="220.24431662558203" y2="44" stroke="#0b6e4f" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#0b6e4f"><title>gpt-oss-20b + Relate lookahead L2: 2/2</title></circle>
+<line x1="167" x2="167" y1="220.24431662558203" y2="44" stroke="#0b6e4f" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="167" cy="44" r="3.5" fill="#0b6e4f"><title>gpt-oss-20b + Relate lookahead L3: 2/2</title></circle>
+<line x1="516" x2="540" y1="48" y2="48" stroke="#0b6e4f" stroke-width="2.25" />
+<text x="546" y="52" font-size="11" fill="#1d1b16">gpt-oss-20b + Relate lookahead</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,44"/>
+<line x1="56" x2="56" y1="256.6463978849967" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#444"><title>gpt-oss-120b + Relate lookahead L2: 1/1</title></circle>
+<line x1="516" x2="540" y1="68" y2="68" stroke="#444" stroke-width="2.25" />
+<text x="546" y="72" font-size="11" fill="#1d1b16">gpt-oss-120b + Relate lookahead</text>
+<polyline fill="none" stroke="#a63d40" stroke-width="2.25"  points="56,44 167,44 278,44 389,44 500,44"/>
+<line x1="56" x2="56" y1="160.44372059355769" y2="44" stroke="#a63d40" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="44" r="3.5" fill="#a63d40"><title>Qwen3.8-27B thinking (high), alone L2: 5/5</title></circle>
+<line x1="167" x2="167" y1="160.44372059355769" y2="44" stroke="#a63d40" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="167" cy="44" r="3.5" fill="#a63d40"><title>Qwen3.8-27B thinking (high), alone L3: 5/5</title></circle>
+<line x1="278" x2="278" y1="160.44372059355769" y2="44" stroke="#a63d40" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="278" cy="44" r="3.5" fill="#a63d40"><title>Qwen3.8-27B thinking (high), alone L4: 5/5</title></circle>
+<line x1="389" x2="389" y1="160.44372059355769" y2="44" stroke="#a63d40" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="389" cy="44" r="3.5" fill="#a63d40"><title>Qwen3.8-27B thinking (high), alone L5: 5/5</title></circle>
+<line x1="500" x2="500" y1="160.44372059355769" y2="44" stroke="#a63d40" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="44" r="3.5" fill="#a63d40"><title>Qwen3.8-27B thinking (high), alone L6: 5/5</title></circle>
+<line x1="516" x2="540" y1="88" y2="88" stroke="#a63d40" stroke-width="2.25" />
+<text x="546" y="92" font-size="11" fill="#1d1b16">Qwen3.8-27B thinking (high), alone</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="56,151.20000000000002 167,44 278,151.20000000000002 389,44 500,97.6"/>
+<line x1="56" x2="56" y1="250.16705816803167" y2="75.52168595067988" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="151.20000000000002" r="3.5" fill="#444"><title>Qwen3.8-27B thinking (default effort), alone L2: 3/5</title></circle>
+<line x1="167" x2="167" y1="160.44372059355769" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="167" cy="44" r="3.5" fill="#444"><title>Qwen3.8-27B thinking (default effort), alone L3: 5/5</title></circle>
+<line x1="278" x2="278" y1="250.16705816803167" y2="75.52168595067988" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="278" cy="151.20000000000002" r="3.5" fill="#444"><title>Qwen3.8-27B thinking (default effort), alone L4: 3/5</title></circle>
+<line x1="389" x2="389" y1="160.44372059355769" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="389" cy="44" r="3.5" fill="#444"><title>Qwen3.8-27B thinking (default effort), alone L5: 5/5</title></circle>
+<line x1="500" x2="500" y1="211.3584252162316" y2="53.707807139903025" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="97.6" r="3.5" fill="#444"><title>Qwen3.8-27B thinking (default effort), alone L6: 4/5</title></circle>
+<line x1="516" x2="540" y1="108" y2="108" stroke="#444" stroke-width="2.25" />
+<text x="546" y="112" font-size="11" fill="#1d1b16">Qwen3.8-27B thinking (default effort), alone</text>
+<polyline fill="none" stroke="#444" stroke-width="2.25"  points="278,44 389,178 500,44"/>
+<line x1="278" x2="278" y1="220.24431662558203" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="278" cy="44" r="3.5" fill="#444"><title>gpt-oss-120b, alone L4: 2/2</title></circle>
+<line x1="389" x2="389" y1="286.66632051336785" y2="69.33367948663212" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="389" cy="178" r="3.5" fill="#444"><title>gpt-oss-120b, alone L5: 1/2</title></circle>
+<line x1="500" x2="500" y1="220.24431662558203" y2="44" stroke="#444" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="44" r="3.5" fill="#444"><title>gpt-oss-120b, alone L6: 2/2</title></circle>
+<line x1="516" x2="540" y1="128" y2="128" stroke="#444" stroke-width="2.25" />
+<text x="546" y="132" font-size="11" fill="#1d1b16">gpt-oss-120b, alone</text>
+<polyline fill="none" stroke="#9aa5b1" stroke-width="2.25" stroke-dasharray="3 3" points="56,97.6 167,312 278,312 389,312 500,312"/>
+<line x1="56" x2="56" y1="211.3584252162316" y2="53.707807139903025" stroke="#9aa5b1" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="97.6" r="3.5" fill="#9aa5b1"><title>No model: random legal moves + Relate lookahead L2: 4/5</title></circle>
+<line x1="167" x2="167" y1="312" y2="195.5562794064423" stroke="#9aa5b1" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="167" cy="312" r="3.5" fill="#9aa5b1"><title>No model: random legal moves + Relate lookahead L3: 0/5</title></circle>
+<line x1="278" x2="278" y1="312" y2="195.5562794064423" stroke="#9aa5b1" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="278" cy="312" r="3.5" fill="#9aa5b1"><title>No model: random legal moves + Relate lookahead L4: 0/5</title></circle>
+<line x1="389" x2="389" y1="312" y2="195.5562794064423" stroke="#9aa5b1" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="389" cy="312" r="3.5" fill="#9aa5b1"><title>No model: random legal moves + Relate lookahead L5: 0/5</title></circle>
+<line x1="500" x2="500" y1="312" y2="195.5562794064423" stroke="#9aa5b1" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#9aa5b1"><title>No model: random legal moves + Relate lookahead L6: 0/5</title></circle>
+<line x1="516" x2="540" y1="148" y2="148" stroke="#9aa5b1" stroke-width="2.25" stroke-dasharray="3 3"/>
+<text x="546" y="152" font-size="11" fill="#1d1b16">No model: random legal moves + Relate lookahead</text>
+<polyline fill="none" stroke="#b8c0c8" stroke-width="2.25" stroke-dasharray="1 3" points="56,97.6 167,312 278,312 389,312 500,312"/>
+<line x1="56" x2="56" y1="211.3584252162316" y2="53.707807139903025" stroke="#b8c0c8" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="56" cy="97.6" r="3.5" fill="#b8c0c8"><title>No model: every legal move, heuristic beam L2: 4/5</title></circle>
+<line x1="167" x2="167" y1="312" y2="195.5562794064423" stroke="#b8c0c8" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="167" cy="312" r="3.5" fill="#b8c0c8"><title>No model: every legal move, heuristic beam L3: 0/5</title></circle>
+<line x1="278" x2="278" y1="312" y2="195.5562794064423" stroke="#b8c0c8" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="278" cy="312" r="3.5" fill="#b8c0c8"><title>No model: every legal move, heuristic beam L4: 0/5</title></circle>
+<line x1="389" x2="389" y1="312" y2="195.5562794064423" stroke="#b8c0c8" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="389" cy="312" r="3.5" fill="#b8c0c8"><title>No model: every legal move, heuristic beam L5: 0/5</title></circle>
+<line x1="500" x2="500" y1="312" y2="195.5562794064423" stroke="#b8c0c8" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+<circle cx="500" cy="312" r="3.5" fill="#b8c0c8"><title>No model: every legal move, heuristic beam L6: 0/5</title></circle>
+<line x1="516" x2="540" y1="168" y2="168" stroke="#b8c0c8" stroke-width="2.25" stroke-dasharray="1 3"/>
+<text x="546" y="172" font-size="11" fill="#1d1b16">No model: every legal move, heuristic beam</text>
+<text x="56" y="350" font-size="10" fill="#8a8472">Bars: 95% Wilson interval. n per point shown on hover.</text>
+</svg>

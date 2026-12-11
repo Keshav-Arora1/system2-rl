@@ -1,0 +1,49 @@
+{
+  "name": "system2-rl",
+  "version": "0.1.0",
+  "private": true,
+  "description": "System-2 lookahead for small language models: the model proposes moves, Relate checks them in forked :memory: worlds, search keeps the survivors, and solved paths become a reusable skill graph.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "s2rl": "tsx apps/cli/src/main.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:live": "S2RL_LIVE=1 pnpm --filter @s2rl/web exec playwright test e2e/live",
+    "test:e2e": "pnpm --filter @s2rl/web e2e",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm typecheck && pnpm lint && pnpm test",
+    "web:dev": "pnpm --filter @s2rl/web dev",
+    "web:build": "pnpm --filter @s2rl/web build",
+    "worker:dev": "pnpm --filter @s2rl/worker dev",
+    "bench:freeze": "tsx apps/cli/src/main.ts bench freeze",
+    "bench:verify": "tsx apps/cli/src/main.ts bench verify",
+    "bench:run": "tsx apps/cli/src/main.ts bench run",
+    "bench:report": "tsx apps/cli/src/main.ts bench report",
+    "bench:replay": "tsx apps/cli/src/main.ts bench run --replay",
+    "demo:record": "tsx apps/web/demo/record.ts",
+    "demo:sound": "tsx apps/web/demo/sound.ts",
+    "export:rl": "tsx apps/cli/src/main.ts --backend native export"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.16.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.14.0",
+    "prettier": "3.10.1",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.2"
+  }
+}

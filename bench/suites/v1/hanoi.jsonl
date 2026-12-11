@@ -1,0 +1,12 @@
+{"domain":"hanoi","id":"hanoi-L1-01","instance":{"disks":3,"from":"C","pegs":["A","B","C"],"to":"A"},"level":1,"referenceLength":7,"seed":419917992}
+{"domain":"hanoi","id":"hanoi-L1-02","instance":{"disks":3,"from":"B","pegs":["A","B","C"],"to":"C"},"level":1,"referenceLength":7,"seed":1057614609}
+{"domain":"hanoi","id":"hanoi-L1-03","instance":{"disks":3,"from":"A","pegs":["A","B","C"],"to":"C"},"level":1,"referenceLength":7,"seed":1695311226}
+{"domain":"hanoi","id":"hanoi-L2-01","instance":{"disks":4,"from":"B","pegs":["A","B","C"],"to":"C"},"level":2,"referenceLength":15,"seed":160181723}
+{"domain":"hanoi","id":"hanoi-L2-02","instance":{"disks":4,"from":"C","pegs":["A","B","C"],"to":"A"},"level":2,"referenceLength":15,"seed":3817452402}
+{"domain":"hanoi","id":"hanoi-L2-03","instance":{"disks":4,"from":"C","pegs":["A","B","C"],"to":"A"},"level":2,"referenceLength":15,"seed":3179755785}
+{"domain":"hanoi","id":"hanoi-L3-01","instance":{"disks":5,"from":"A","pegs":["A","B","C"],"to":"B"},"level":3,"referenceLength":31,"seed":4178616746}
+{"domain":"hanoi","id":"hanoi-L3-02","instance":{"disks":5,"from":"B","pegs":["A","B","C"],"to":"C"},"level":3,"referenceLength":31,"seed":521346067}
+{"domain":"hanoi","id":"hanoi-L3-03","instance":{"disks":5,"from":"B","pegs":["A","B","C"],"to":"C"},"level":3,"referenceLength":31,"seed":2903223512}
+{"domain":"hanoi","id":"hanoi-L4-01","instance":{"disks":6,"from":"A","pegs":["A","B","C"],"to":"B"},"level":4,"referenceLength":63,"seed":3918880477}
+{"domain":"hanoi","id":"hanoi-L4-02","instance":{"disks":6,"from":"B","pegs":["A","B","C"],"to":"A"},"level":4,"referenceLength":63,"seed":3281183860}
+{"domain":"hanoi","id":"hanoi-L4-03","instance":{"disks":6,"from":"B","pegs":["A","B","C"],"to":"A"},"level":4,"referenceLength":63,"seed":899306415}

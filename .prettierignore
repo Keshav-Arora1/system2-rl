@@ -1,0 +1,17 @@
+node_modules
+dist
+coverage
+pnpm-lock.yaml
+.scratch
+.s2rl
+bench/suites
+bench/results
+bench/cassettes
+apps/web/public/runs
+*.md
+apps/web/public
+examples
+media
+.kiro/settings
+eslint.json
+bench/runs

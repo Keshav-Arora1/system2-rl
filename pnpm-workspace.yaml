@@ -1,0 +1,15 @@
+packages:
+  - "packages/*"
+  - "apps/*"
+
+# Dependencies allowed to run install scripts. Everything else is blocked by default.
+allowBuilds:
+  esbuild: true
+  koffi: true
+  workerd: true
+
+minimumReleaseAgeExclude:
+  - "@cloudflare/workers-types@5.20261129.1"
+  - "@cloudflare/workers-utils@0.59.0"
+  - miniflare@5.20261127.1-beta
+  - wrangler@4.169.1
