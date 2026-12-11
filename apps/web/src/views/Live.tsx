@@ -13,7 +13,13 @@ import {
 } from "@s2rl/engine";
 import { FrontierProposer, LlmProposer, RankProposer, type ReasoningEffort } from "@s2rl/llm";
 import { useEffect, useRef, useState } from "react";
-import { proxyAvailable, ProxyChatClient, runtimeFor, tabMemory } from "../engine/browser.ts";
+import {
+  detectDirectProvider,
+  proxyAvailable,
+  ProxyChatClient,
+  runtimeFor,
+  tabMemory,
+} from "../engine/browser.ts";
 import { SearchView } from "./SearchView.tsx";
 
 type Mode = "frontier" | "propose" | "rank";
@@ -40,8 +46,14 @@ const PROPOSERS: Array<{
   },
   {
     id: "allam-frontier",
-    label: "ALLaM-2-7B picks from Relate's checked moves (Groq key)",
+    label: "ALLaM-2-7B / Llama-3.1-8B picks from Relate's checked moves (Groq key)",
     model: "allam-2-7b",
+    mode: "frontier",
+  },
+  {
+    id: "gemini-frontier",
+    label: "Gemini 2.5 Flash picks from Relate's checked moves (Google AI Studio key)",
+    model: "gemini-2.5-flash",
     mode: "frontier",
   },
 ];
@@ -65,6 +77,9 @@ export function Live() {
     void proxyAvailable().then(setAvailable);
   }, []);
 
+  const directProvider = detectDirectProvider(key);
+  const canRun = available !== false || directProvider !== null;
+
   const start = async () => {
     setEvents([]);
     setResult(null);
@@ -83,7 +98,7 @@ export function Live() {
         instance,
       };
       const choice = PROPOSERS.find((p) => p.id === proposerId) ?? PROPOSERS[0]!;
-      const client = new ProxyChatClient(key || null);
+      const client = new ProxyChatClient(key || null, available === false);
       const common = {
         client,
         model: choice.model,
@@ -144,9 +159,9 @@ export function Live() {
       </div>
       {available === false ? (
         <p className="note">
-          No model proxy is reachable from this page. Run <code>pnpm s2rl serve</code> locally, or
-          deploy the Worker in <code>apps/worker</code>. Recorded runs on the Watch page need no
-          proxy.
+          {directProvider
+            ? `Direct browser BYOK active (${directProvider.toUpperCase()}) — key stays in sessionStorage and calls ${directProvider} directly over HTTPS with zero server needed.`
+            : "Static GitHub Pages has no /api/chat server proxy: paste a Groq (gsk_…), Google AI Studio (AIza…), or OpenRouter (sk-or-…) key below to run directly from your browser, or run `pnpm s2rl serve` / deploy `apps/worker` for NVIDIA NIM (nvapi-…)."}
         </p>
       ) : null}
       <section className="panel">
@@ -206,7 +221,7 @@ export function Live() {
               type="password"
               autoComplete="off"
               value={key}
-              placeholder="nvapi-… or gsk_…"
+              placeholder="gsk_…, AIza…, sk-or-…, or nvapi-…"
               onChange={(e) => setKey(e.target.value)}
               disabled={running}
             />
@@ -229,7 +244,7 @@ export function Live() {
               className="btn primary"
               type="button"
               onClick={start}
-              disabled={available === false}
+              disabled={!canRun}
             >
               Run search
             </button>

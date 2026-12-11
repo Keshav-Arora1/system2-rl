@@ -41,19 +41,33 @@ export async function resetTabMemory(): Promise<void> {
 }
 
 /**
- * Chat client for live mode: posts to the same-origin proxy (the Cloudflare
- * Worker, or `pnpm s2rl serve` locally). A key typed by the visitor is sent
- * per request and never stored by the proxy.
+ * Chat client for live mode: posts to the same-origin proxy (Cloudflare
+ * Worker or `pnpm s2rl serve`) when reachable, and automatically falls back
+ * to direct browser HTTPS calls for CORS-enabled BYOK providers (Groq `gsk_`,
+ * Google AI Studio `AIza`, OpenRouter `sk-or-`) on static hosts like GitHub Pages.
  */
+export function detectDirectProvider(key: string | null | undefined): "groq" | "gemini" | "openrouter" | null {
+  const k = (key ?? "").trim();
+  if (k.startsWith("gsk_")) return "groq";
+  if (k.startsWith("AIza")) return "gemini";
+  if (k.startsWith("sk-or-")) return "openrouter";
+  return null;
+}
+
 export class ProxyChatClient implements ChatClient {
   readonly #key: string | null;
-  constructor(key: string | null) {
-    this.#key = key;
+  readonly #allowDirect: boolean;
+  constructor(key: string | null, allowDirect = false) {
+    this.#key = key ? key.trim() : null;
+    this.#allowDirect = allowDirect;
   }
   async complete(
     request: ChatRequest,
     options: { signal?: AbortSignal } = {},
   ): Promise<ChatResponse> {
+    if (this.#allowDirect) {
+      return this.#completeDirect(request, options.signal);
+    }
     const res = await fetch("/api/chat", {
       method: "POST",
       headers: {
@@ -67,6 +81,108 @@ export class ProxyChatClient implements ChatClient {
     if (!res.ok || "error" in body)
       throw new Error("error" in body ? body.error : `proxy returned ${res.status}`);
     return body;
+  }
+
+  async #completeDirect(request: ChatRequest, signal?: AbortSignal): Promise<ChatResponse> {
+    const prov = detectDirectProvider(this.#key);
+    if (!prov || !this.#key) {
+      throw new Error(
+        "Static hosting supports direct browser BYOK for Groq (gsk_…), Gemini (AIza…), or OpenRouter (sk-or-…). NVIDIA NIM requires /api/chat via `pnpm s2rl serve` or Cloudflare Worker.",
+      );
+    }
+    const t0 = performance.now();
+    if (prov === "gemini") {
+      const model = request.model.startsWith("gemini") ? request.model : "gemini-2.5-flash";
+      const sys = request.messages.filter((m) => m.role === "system").map((m) => m.content).join("\n\n");
+      const contents = request.messages
+        .filter((m) => m.role !== "system")
+        .map((m) => ({
+          role: m.role === "assistant" ? "model" : "user",
+          parts: [{ text: m.content }],
+        }));
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(this.#key)}`;
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          ...(sys ? { systemInstruction: { parts: [{ text: sys }] } } : {}),
+          contents,
+          generationConfig: {
+            temperature: request.temperature ?? 0,
+            maxOutputTokens: request.maxTokens ?? 512,
+            ...(request.json ? { responseMimeType: "application/json" } : {}),
+          },
+        }),
+        ...(signal ? { signal } : {}),
+      });
+      const raw = (await res.json()) as {
+        candidates?: Array<{ content?: { parts?: Array<{ text?: string }> }; finishReason?: string }>;
+        usageMetadata?: { promptTokenCount?: number; candidatesTokenCount?: number };
+        error?: { message?: string };
+      };
+      if (!res.ok || raw.error) throw new Error(raw.error?.message ?? `Gemini HTTP ${res.status}`);
+      const text = raw.candidates?.[0]?.content?.parts?.map((p) => p.text ?? "").join("") ?? "";
+      return {
+        text,
+        usage: {
+          inputTokens: raw.usageMetadata?.promptTokenCount ?? 0,
+          cachedInputTokens: 0,
+          outputTokens: raw.usageMetadata?.candidatesTokenCount ?? 0,
+          reasoningTokens: 0,
+        },
+        model,
+        finishReason: raw.candidates?.[0]?.finishReason ?? "stop",
+        latencyMs: Math.round(performance.now() - t0),
+        cached: false,
+      };
+    }
+
+    const endpoint =
+      prov === "groq"
+        ? "https://api.groq.com/openai/v1/chat/completions"
+        : "https://openrouter.ai/api/v1/chat/completions";
+    const model =
+      prov === "groq"
+        ? request.model.includes("nvidia/") || request.model.startsWith("gemini")
+          ? "llama-3.1-8b-instant"
+          : request.model
+        : request.model.startsWith("nvidia/")
+          ? "nvidia/nemotron-nano-9b-v2:free"
+          : request.model;
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        authorization: `Bearer ${this.#key}`,
+      },
+      body: JSON.stringify({
+        model,
+        messages: request.messages,
+        temperature: request.temperature ?? 0,
+        max_tokens: request.maxTokens ?? 512,
+        ...(request.json ? { response_format: { type: "json_object" } } : {}),
+      }),
+      ...(signal ? { signal } : {}),
+    });
+    const raw = (await res.json()) as {
+      choices?: Array<{ message?: { content?: string }; finish_reason?: string }>;
+      usage?: { prompt_tokens?: number; completion_tokens?: number };
+      error?: { message?: string };
+    };
+    if (!res.ok || raw.error) throw new Error(raw.error?.message ?? `${prov} HTTP ${res.status}`);
+    return {
+      text: raw.choices?.[0]?.message?.content ?? "",
+      usage: {
+        inputTokens: raw.usage?.prompt_tokens ?? 0,
+        cachedInputTokens: 0,
+        outputTokens: raw.usage?.completion_tokens ?? 0,
+        reasoningTokens: 0,
+      },
+      model,
+      finishReason: raw.choices?.[0]?.finish_reason ?? "stop",
+      latencyMs: Math.round(performance.now() - t0),
+      cached: false,
+    };
   }
 }
 
